@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/hello")
 public class Controller {
 
-    @GetMapping   // ✅ THIS IS REQUIRED
+    @GetMapping
     public String hello() {
         return "Welcome to Spring Boot Company!";
     }
